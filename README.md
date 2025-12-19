@@ -1,0 +1,1 @@
+# Gizlilik-Politikas--Aral-kl-Oru-Su-Takibi
